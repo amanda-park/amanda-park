@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="20" role="img" aria-label="RAG &amp; Vector DBs">
+<title>RAG &amp; Vector DBs</title>
+<desc>Tabler Icons database-search (MIT)</desc>
+<linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+<clipPath id="r"><rect width="128" height="20" rx="3"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="128" height="20" fill="#0369A1"/>
+<rect width="128" height="20" fill="url(#s)"/>
+</g>
+<g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">
+<image x="5" y="3" width="14" height="14" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTQgNmMwIDEuNjU3IDMuNTgyIDMgOCAzczggLTEuMzQzIDggLTNzLTMuNTgyIC0zIC04IC0zcy04IDEuMzQzIC04IDMiIC8+CiAgPHBhdGggZD0iTTQgNnY2YzAgMS42NTcgMy41ODIgMyA4IDNtOCAtMy41di01LjUiIC8+CiAgPHBhdGggZD0iTTQgMTJ2NmMwIDEuNjU3IDMuNTgyIDMgOCAzIiAvPgogIDxwYXRoIGQ9Ik0xNSAxOGEzIDMgMCAxIDAgNiAwYTMgMyAwIDEgMCAtNiAwIiAvPgogIDxwYXRoIGQ9Ik0yMC4yIDIwLjJsMS44IDEuOCIgLz48L3N2Zz4="/>
+<g transform="scale(.1)">
+<text x="730" y="150" fill="#010101" fill-opacity=".3" textLength="1000">RAG &amp; Vector DBs</text>
+<text x="730" y="140" textLength="1000">RAG &amp; Vector DBs</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="20" role="img" aria-label="XGBoost">
+<title>XGBoost</title>
+<desc>XGBoost tree mark</desc>
+<linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+<clipPath id="r"><rect width="75" height="20" rx="3"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="75" height="20" fill="#05122A"/>
+<rect width="75" height="20" fill="url(#s)"/>
+</g>
+<g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">
+<image x="5" y="3" width="14" height="14" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN0REM0ZDIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iMTIiIGN5PSI0IiByPSIyLjIiLz48Y2lyY2xlIGN4PSI1IiBjeT0iMTIiIHI9IjIuMiIvPjxjaXJjbGUgY3g9IjE5IiBjeT0iMTIiIHI9IjIuMiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMjAiIHI9IjIuMiIvPjxwYXRoIGQ9Ik0xMC41IDUuNiA2LjQgMTAuMU0xMy41IDUuNmw0LjEgNC41TTYuMiAxNGw0LjQgNC41TTE3LjggMTRsLTQuNCA0LjUiLz48L3N2Zz4="/>
+<g transform="scale(.1)">
+<text x="465" y="150" fill="#010101" fill-opacity=".3" textLength="470">XGBoost</text>
+<text x="465" y="140" textLength="470">XGBoost</text>
+</g>
+</g>
+</svg>
