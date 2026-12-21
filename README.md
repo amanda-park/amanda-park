@@ -4,11 +4,11 @@
     </h1>
 </div>
 
-I'm a data scientist & AI engineer with over 7 years of experience developing solutions to improve patient outcomes. I build LLM, RAG, and agentic workflows on customer Azure instances and predictive models within Epic through their Nebula framework.
+I'm a data scientist & AI engineer with over 7 years of experience developing solutions to improve patient outcomes. I build LLM, RAG, and agentic workflows primarily on customer Azure instances and predictive models within Epic through their Nebula framework. Master's degree in Statistics.
 
 # Epic Certifications
 
-Actively maintained Epic Systems certifications in Cogito, Caboodle, and Clarity:
+Actively maintained Epic Systems certifications: Cogito (March 2026), Clarity Data Model (December 2026), Caboodle Data Model (December 2026):
 
 ![Epic Cogito](assets/badges/epic-cogito.svg) ![Epic Caboodle](assets/badges/epic-caboodle.svg) ![Epic Clarity](assets/badges/epic-clarity.svg)
 
